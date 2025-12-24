@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header styling */
+header {
+    background-color: #2d2a42;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Section common styling */
+section {
+    padding: 20px;
+    margin: 15px;
+}
+
+/* Headings */
+h2 {
+    color: #030b14;
+}
+
+/* Skills list */
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    background-color: #ecf0f1;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+/* Footer */
+footer {
+    background-color: #02070c;
+    color: rgb(245, 245, 245);
+    text-align: center;
+    padding: 10px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    section {
+        margin: 8px;
+    }
+}
